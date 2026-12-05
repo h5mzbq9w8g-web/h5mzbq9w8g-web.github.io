@@ -5,7 +5,7 @@ const P=window.HOS||[];
 const by=Object.fromEntries(P.map(p=>[p.r,p]));
 const FAM=[['barq','Barquettes','barq-noire'],['pots','Pots à sauce','il-pots'],['gob','Gobelets et pailles','gob500'],['serv','Couverts et serviettes','couverts'],['sacs','Sacs bretelle','bretelle'],['poub10','Sacs poubelle, par 10','sac160t'],['poubpro','Sacs poubelle pro','sac30'],['gants','Gants','il-gants']];
 const PACKS=[
- {n:'Pack Fêtes',s:'Barquettes 1000 et 750 ml, pots 2 oz, serviettes',q:{PBD0019:2,PBD0121:2,PBD0013:1,PBD0109:10}},
+ {n:'Pack Barquettes',s:'Barquettes 1000 et 750 ml, pots 2 oz, serviettes',q:{PBD0019:2,PBD0121:2,PBD0013:1,PBD0109:10}},
  {n:'Pack Snack du mois',s:'Barquettes 650 ml, pots, gobelets, serviettes, sacs, gants',q:{'PBD-650':1,PBD0013:1,PBD0031:4,NH406BL:1,BD100GR011:1,'ISOGV308 L':1}},
  {n:'Pack Restaurant',s:'Barquettes 650 et 1000 ml, pots, serviettes, sacs, gants',q:{'PBD-650':2,PBD0019:1,PBD0013:1,NH406BL:1,BD131NR014:1,'ISOGNB321 L':1}},
  {n:'Pack Hygiène',s:'Sacs 30, 100 et 130 L, gants vinyle et nitrile',q:{BD030GR035:1,BD100GR011:1,BD131NR014:2,'ISOGV308 L':1,'ISOGNB321 L':1}}

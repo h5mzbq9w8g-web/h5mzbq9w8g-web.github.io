@@ -18,8 +18,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{--navy:#0d2440;--navy2:#13325a;--sea:#1e6fa8;--gold:#e3b35c;--or:#e8821e;--or2:#d06f10;--wa:#1faa59;--bg:#f3f1ea;--card:#fff;--ink:#14202e;--mut:#66707b;--line:#e6e1d4;--r:18px;--safe-b:env(safe-area-inset-bottom);--safe-t:env(safe-area-inset-top)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -160,7 +159,7 @@ h3.sec small{font:500 14px Inter,sans-serif;color:var(--mut)}
 .install .t{flex:1;font-size:13.5px}.install b{display:block;font-size:15px}
 .install button{background:var(--navy);color:#fff;border-radius:11px;padding:10px 12px;font-weight:700;font-size:14px}
 footer{margin:34px 0 10px;color:var(--mut);font-size:13px;text-align:center;line-height:1.6}
-footer b{color:var(--ink)}
+footer b{color:var(--ink)} footer .legal{margin-top:10px;text-align:left;font-size:12px} footer .legal summary{cursor:pointer;text-align:center;text-decoration:underline} footer .legal p{margin:8px 0}
 .toast{position:fixed;left:50%;top:calc(14px + var(--safe-t));transform:translate(-50%,-140%);background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-size:14px;font-weight:600;z-index:80;transition:transform .3s;max-width:92vw;text-align:center}
 .toast.on{transform:translate(-50%,0)}
 .fly{position:fixed;z-index:70;width:44px;height:44px;border-radius:12px;overflow:hidden;pointer-events:none;transition:transform .55s cubic-bezier(.5,-.3,.7,1),opacity .55s}
@@ -220,8 +219,8 @@ footer b{color:var(--ink)}
 <main class="wrap">
  <section id="home">
   <div class="hero" id="hero">
-   <article class="slide s1"><div class="tx"><div><h2>Barquettes 1000 et 750 ml pour les fêtes</h2><p>Chanté Nwèl, réveillons, marchés de Noël : le stock est là.</p></div><button class="pill" data-go="barq">Voir les barquettes</button></div><div class="ph big"><b>1000</b><b>750</b><span>ml</span></div></article>
-   <article class="slide s2"><div class="tx"><div><h2>Pack Fêtes prêt en 1 geste</h2><p>Barquettes, pots à sauce et serviettes, au prix catalogue.</p></div><button class="pill" data-pack="0">Ajouter le pack</button></div><div class="ph big"><b>177</b><span>€ HT le pack</span></div></article>
+   <article class="slide s1"><div class="tx"><div><h2>Barquettes noires 1000 et 750 ml</h2><p>En stock en Martinique, livrées dans la semaine.</p></div><button class="pill" data-go="barq">Voir les barquettes</button></div><div class="ph big"><b>1000</b><b>750</b><span>ml</span></div></article>
+   <article class="slide s2"><div class="tx"><div><h2>Pack Barquettes prêt en 1 geste</h2><p>Barquettes, pots à sauce et serviettes, au prix catalogue.</p></div><button class="pill" data-pack="0">Ajouter le pack</button></div><div class="ph big"><b>177</b><span>€ HT le pack</span></div></article>
    <article class="slide s3"><div class="tx"><div><h2>Stock en Martinique, livré chez vous</h2><p>Centre et Sud. Pierre vous confirme le jour de livraison.</p></div><button class="pill" data-go="all">Tout le catalogue</button></div><div class="ph big"><b>47</b><span>références en stock</span></div></article>
   </div>
   <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
@@ -242,7 +241,14 @@ footer b{color:var(--ink)}
  <footer>
   <b>Ho's Import-Export</b> · Carrefour Diaka, Le Marin, Martinique<br>
   Commandes et conseils : Pierre, <a href="https://wa.me/596696273099" target="_blank" rel="noopener">0696 27 30 99</a> (WhatsApp)<br>
-  Prix HT en euros, TVA 8,5 % en sus. Prix et disponibilité confirmés à chaque commande.
+  Vente réservée aux professionnels. Prix HT en euros, TVA 8,5 % en sus. Prix et disponibilité confirmés à chaque commande.
+  <details class="legal"><summary>Mentions légales et données personnelles</summary>
+   <p><b>Éditeur</b> : Ho's Import-Export, SASU au capital de 1 000 €, RCS Fort-de-France 109 289 991, SIRET 109 289 991 00019, siège Carrefour Diaka, 97290 Le Marin, Martinique. Téléphone 0696 27 30 99, email <a href="mailto:contact@hosimportexport.com">contact@hosimportexport.com</a>. Directeur de la publication : Yun Guang Ho, président.</p>
+   <p><b>Commercial</b> : Pierre-Emmanuel Térosier, agent commercial indépendant de Ho's Import-Export.</p>
+   <p><b>Hébergement</b> : GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
+   <p><b>Conditions de vente</b> : les conditions générales de vente de Ho's Import-Export sont communiquées sur simple demande. La commande n'est ferme qu'après confirmation par Ho's (prix, stock, jour de livraison).</p>
+   <p><b>Vos données</b> : ce site n'utilise ni cookie publicitaire ni mesure d'audience. Votre panier et les informations de livraison que vous saisissez restent sur votre téléphone. Elles ne sont transmises à Ho's Import-Export que si vous envoyez la commande par WhatsApp, pour la traiter, vous livrer et vous facturer. Elles sont conservées le temps de la relation commerciale puis 3 ans, sauf obligations comptables. Vous pouvez demander l'accès, la rectification ou l'effacement de vos données, ou vous opposer à toute prospection, par email à <a href="mailto:contact@hosimportexport.com">contact@hosimportexport.com</a> ou en répondant STOP sur WhatsApp. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+  </details>
  </footer>
 </main>
 
